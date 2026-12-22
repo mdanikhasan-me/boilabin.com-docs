@@ -1,17 +1,18 @@
-# Boilabin Documentation
+# Boilabin documentation
 
-Welcome to the public documentation for **Boilabin** — a Bangladesh-first online marketplace built for clear product discovery, transparent pricing, reliable delivery, and connected store operations.
+These guides explain what [boilabin.com](https://boilabin.com) does, how its pages and admin tools are laid out, how the backend handles orders and stock, and what is launching next.
 
 ## Guides
 
-| Document | What it covers |
-| --- | --- |
-| [Product Overview](./overview.md) | What Boilabin is, who it is built for, and the core customer & merchant journeys |
-| [Platform Architecture & Vision](./platform-architecture.md) | How the current live storefront preview relates to the full-stack production platform |
-| [Launch Roadmap](./roadmap.md) | What is live right now on `boilabin.com` and what launches next |
+1. [Product overview](./overview.md) explains what Boilabin is, how shopping and Bangladesh delivery work, and what the store team manages inside `/admin`.
+2. [Pages and admin guide](./pages-and-admin.md) lists the storefront routes and admin screens and what each one handles.
+3. [Platform architecture](./platform-architecture.md) documents the tech stack, folder layout, PostgreSQL schema, checkout transaction safety, PDF invoices, email outbox, security checks, and static preview build.
+4. [Launch roadmap](./roadmap.md) tracks what is live on `boilabin.com` right now and the milestones left for full production launch.
 
-## Live Storefront
+## Live preview
 
-Explore the storefront experience at **[https://boilabin.com](https://boilabin.com)**.
+You can test the public storefront UI at [boilabin.com](https://boilabin.com).
 
-> **Note on source code:** Boilabin's application code, backend services, database schema, and operational assets are maintained in a private repository. This public repository publishes product documentation and updates only.
+## Source code note
+
+Boilabin's application code, database schema, customer records, and store assets live in a separate private repository. This public repository publishes product and architecture documentation only.

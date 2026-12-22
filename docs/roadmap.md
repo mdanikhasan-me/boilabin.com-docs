@@ -1,19 +1,29 @@
-# Launch Roadmap
+# Launch roadmap
 
-## Phase 1 — Live Storefront Preview (Live Now)
-- [x] Brand identity, design system, and responsive storefront UI
-- [x] Department showcase pages and category directory
-- [x] Interactive product catalog with variant selection, galleries, and specs
-- [x] Client-side search, filtering, sorting, wishlist, comparison, and cart drawer
-- [x] Public storefront preview hosted on **[boilabin.com](https://boilabin.com)**
+Boilabin is going live in stages. Anyone can try the storefront interface on `boilabin.com` now while backend hosting and local payment setup finish up.
 
-## Phase 2 — Production Backend & Live Ordering (Next)
-- [ ] Dedicated full-stack cloud hosting and production PostgreSQL database
-- [ ] Customer accounts, authentication, and saved Bangladesh delivery addresses
-- [ ] Live checkout, Cash on Delivery, local digital payments, and promo codes
-- [ ] Automated order confirmation emails, printable invoices, and real-time order tracking
+## Live now on `boilabin.com`
 
-## Phase 3 — Post-Purchase & Store Scale (Planned)
-- [ ] Verified-buyer product reviews and rating moderation
-- [ ] Streamlined returns and refund workflow
-- [ ] Expanded multi-department catalog, promotions, and operational analytics
+* [x] Brand identity, design system, and responsive storefront UI for mobile and desktop
+* [x] Eight department pages and full category directory
+* [x] Product detail pages with galleries, variant selectors, stock badges, and specification tables
+* [x] Browser search, category and price filters, sorting, wishlist, side by side comparison (up to 4 items), and cart drawer
+* [x] Help, FAQ, shipping, returns, payment info, privacy, and terms pages
+* [x] Public static preview live at [boilabin.com](https://boilabin.com)
+
+## Next for live ordering
+
+* [ ] Production hosting for the Next.js server and a managed PostgreSQL database
+* [ ] Live customer accounts, Google and email sign in, and saved Bangladesh delivery addresses
+* [ ] Live checkout with Cash on Delivery, coupon validation, and transactional stock locking
+* [ ] Automated order emails via the `EmailOutbox` worker and Brevo webhooks
+* [ ] Live order tracking and downloadable PDF invoices
+* [ ] Production deployment of the private `/admin` workspace
+
+## Planned after launch
+
+* [ ] Live `bKash` and `Nagad` mobile banking checkout once merchant accounts are approved
+* [ ] Card payment integration for local and international cards
+* [ ] Verified buyer product reviews and rating moderation
+* [ ] Live return request, pickup, inspection, and refund workflow
+* [ ] Broader product catalog across all eight departments alongside sales and inventory reporting
