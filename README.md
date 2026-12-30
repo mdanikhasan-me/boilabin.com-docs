@@ -49,6 +49,8 @@ In pure coding difficulty, an online store does not look scary on day one. The f
 
 Building the admin side changed my priorities fast. When you are the person using that dashboard every day, slow tables and extra clicks get annoying right away. Most of the work ended up going into practical details: keeping category browsing quick, locking stock safely inside database transactions when someone orders, normalizing local Bangladesh phone numbers, and making sure account, order, and checkout pages never serve stale cached data.
 
+I wrote up [what happens when two people order the last item](https://mdanikhasan.com/work/boilabin/). For the transaction steps, see [order safety and stock locking](./docs/platform-architecture.md#order-safety-and-stock-locking).
+
 ## How the store works
 
 ### Browsing and deciding
@@ -94,5 +96,5 @@ This repository is public so people can read the documentation and follow the pr
 ## Contact
 
 * Storefront: [boilabin.com](https://boilabin.com)
-* Author: [MD Anik Hasan](https://mdanikhasan.com/)
+* Author: [MD Anik Hasan](https://mdanikhasan.com/about/)
 * GitHub: [@mdanikhasan-me](https://github.com/mdanikhasan-me)
